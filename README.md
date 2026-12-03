@@ -4,7 +4,7 @@
 
 # Hi, I'm Amantai Toktosunov
 
-Software developer focused on mobile and systems programming. I build cross-platform apps with Flutter & Dart, work on games and desktop tools in C++ with Raylib, and have backend experience with Node.js, TypeScript, and MongoDB. Daily tools: Git, VS Code, and CLion.
+Software developer focused on mobile and systems programming. I build cross-platform apps with Flutter & Dart, work on games and desktop tools in C++ with Raylib, and have backend experience with Node.js, TypeScript, and MongoDB, also I study the data science. Daily tools: Git, Cursor, CLion, PyTorch.
 
 
 Find me on [LinkedIn](https://www.linkedin.com/in/amantai-toktosunov-915516294/)
