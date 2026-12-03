@@ -6,6 +6,9 @@
 
 Software developer focused on mobile and systems programming. I build cross-platform apps with Flutter & Dart, work on games and desktop tools in C++ with Raylib, and have backend experience with Node.js, TypeScript, and MongoDB. Daily tools: Git, VS Code, and CLion.
 
+
+Find me on [LinkedIn](https://www.linkedin.com/in/amantai-toktosunov-915516294/)
+
 <br/>
 
 <div align="center">
