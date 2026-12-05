@@ -9,14 +9,6 @@ Software developer focused on mobile and systems programming. I build cross-plat
 
 Find me on [LinkedIn](https://www.linkedin.com/in/amantai-toktosunov-915516294/)
 
-<br/>
-
-<div align="center">
-<img src="./combined.svg" width="860" alt="portrait and terminal"/>
-</div>
-
-<br/>
-
 # Tech Stack:
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
